@@ -1,2 +1,60 @@
-<!-- <app-galaxy></app-galaxy> -->
- <app-prettier-demo></app-prettier-demo>
+<div class="app-shell">
+  <aside class="sidebar" [class.open]="mobileNavOpen">
+    <div class="brand">
+      <div class="brand-icon">⚡</div>
+      <div>
+        <div class="brand-name">Angular AI Studio</div>
+        <div class="brand-sub">v22 · Cloud + On-Device</div>
+      </div>
+    </div>
+
+    <nav class="nav">
+      <div class="nav-group-label">Core Hub</div>
+      <a
+        routerLink="/"
+        routerLinkActive="active"
+        [routerLinkActiveOptions]="{ exact: true }"
+        (click)="closeMobileNav()"
+      >
+        <span class="nav-ico">🧭</span> Overview &amp; Readiness
+      </a>
+
+      <div class="nav-group-label">Cloud &amp; Managed AI</div>
+      <a routerLink="/gemini" routerLinkActive="active" (click)="closeMobileNav()">
+        <span class="nav-ico">✨</span> Gemini API
+        <span class="nav-pill blue">SDK</span>
+      </a>
+      <a routerLink="/firebase-ai" routerLinkActive="active" (click)="closeMobileNav()">
+        <span class="nav-ico">🔥</span> Firebase AI Logic
+        <span class="nav-pill amber">Tools</span>
+      </a>
+
+      <div class="nav-group-label">On-Device AI</div>
+      <a routerLink="/webllm" routerLinkActive="active" (click)="closeMobileNav()">
+        <span class="nav-ico">🧠</span> Gemma + WebLLM
+        <span class="nav-pill emerald">WebGPU</span>
+      </a>
+      <a routerLink="/webnn" routerLinkActive="active" (click)="closeMobileNav()">
+        <span class="nav-ico">⚡</span> WebNN Inference
+        <span class="nav-pill purple">NPU</span>
+      </a>
+    </nav>
+
+    <div class="sidebar-footer">
+      <div class="foot-note">
+        <span class="pulse-dot"></span> Signals + Standalone Routes
+      </div>
+    </div>
+  </aside>
+
+  <div class="main-wrap">
+    <header class="mobile-bar">
+      <button class="btn sm" (click)="toggleMobileNav()">☰ Menu</button>
+      <strong>Angular AI Studio</strong>
+    </header>
+
+    <main class="content">
+      <router-outlet></router-outlet>
+    </main>
+  </div>
+</div>

@@ -15,6 +15,7 @@ interface Star {
 }
 @Component({
   selector: 'app-galaxy',
+  standalone: false,
   templateUrl: './galaxy.component.html',
   styleUrls: ['./galaxy.component.scss'],
   animations: animations

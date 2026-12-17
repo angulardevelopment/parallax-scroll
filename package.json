@@ -17,6 +17,10 @@
     "@angular/platform-browser": "~22.0.5",
     "@angular/platform-browser-dynamic": "~22.0.5",
     "@angular/router": "~22.0.5",
+    "@firebase/ai": "3.1.0",
+    "@firebase/app": "0.16.7",
+    "@google/genai": "3.7.0",
+    "@mlc-ai/web-llm": "0.2.89",
     "ngx-parallax-scroll": "^1.0.2",
     "prettier": "3.9.4",
     "rxjs": "~7.8.2",
@@ -24,7 +28,7 @@
     "zone.js": "~0.16.2"
   },
   "devDependencies": {
-    "@angular-devkit/build-angular": "~22.0.5",
+    "@angular/build": "22.3.0",
     "@angular/cli": "~22.0.5",
     "@angular/compiler-cli": "~22.0.5",
     "@types/jasmine": "~6.0.0",

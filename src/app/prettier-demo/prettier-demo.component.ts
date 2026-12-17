@@ -5,6 +5,7 @@ import * as estree from 'prettier/plugins/estree';
 
 @Component({
   selector: 'app-prettier-demo',
+  standalone: false,
   templateUrl: './prettier-demo.component.html',
   styleUrls: ['./prettier-demo.component.scss']
 })
